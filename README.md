@@ -1,52 +1,83 @@
 # Linux Authentication Threat Monitor
 
-A Python-based cybersecurity project that analyzes Linux authentication logs and identifies suspicious login activity through IP-based monitoring and risk classification.
+A Python-based defensive security project that analyzes Linux authentication logs, identifies suspicious login activity, classifies IP-based risks, and displays security insights through a Streamlit dashboard.
+
+## Project Overview
+
+The Linux Authentication Threat Monitor is a beginner SOC/Blue Team project designed to demonstrate basic authentication log analysis and security monitoring.
+
+It processes authentication events, detects repeated failed login attempts, and highlights potentially suspicious activity for further investigation.
 
 ## Features
 
-- Linux authentication log analysis
-- Failed and successful login detection
-- IP-based attempt counting
-- LOW, MEDIUM and HIGH risk classification
-- Authentication event correlation
-- Security dashboard using Streamlit
-- Login activity charts and analytics
-- CSV report generation
-- Incident management system
+- Authentication log analysis
+- Failed and successful login tracking
+- IP-based failed login counting
+- Risk classification (Low, Medium, High)
+- Suspicious login correlation
+- Security alerts and threat summaries
+- Interactive Streamlit dashboard
+- Incident management (Open, Investigating, Resolved)
+- CSV security report export
+- Authentication event timeline
 
-## Technologies
+## Technologies Used
 
 - Python
-- Linux / Kali Linux
-- Pandas
 - Streamlit
-- CSV and JSON
+- Pandas
+- Linux / Kali Linux
+- Git and GitHub
 
 ## Project Structure
 
 ```text
 login-monitor/
-├── auth.log
-├── monitor.py
 ├── dashboard.py
-├── security_report.txt
-├── security_report.csv
-├── incidents.json
-└── README.md
+├── monitor.py
+├── README.md
+├── requirements.txt
+└── .gitignore
 ```
 
-## Run the Project
+## Installation
+
+Clone the repository:
+
+```bash
+git clone git@github.com:Azaan012/-linux-authentication-threat-monitor.git
+```
+
+Move into the project directory:
+
+```bash
+cd -linux-authentication-threat-monitor
+```
+
+Create a virtual environment:
+
+```bash
+python3 -m venv venv
+```
+
+Activate it:
+
+```bash
+source venv/bin/activate
+```
 
 Install dependencies:
 
 ```bash
-pip install streamlit pandas
+pip install -r requirements.txt
 ```
 
-Run the analyzer:
+## Usage
+
+Run the authentication log analyzer:
 
 ```bash
-python3 monitor.py
+python monitor.py
 ```
 
 Launch the dashboard:
@@ -55,19 +86,27 @@ Launch the dashboard:
 streamlit run dashboard.py
 ```
 
-## Risk Classification
+Open the local URL displayed in your terminal to access the dashboard.
 
-- LOW: 1–2 failed attempts
-- MEDIUM: 3–4 failed attempts
-- HIGH: 5 or more failed attempts
+**Note:** The project uses a local `auth.log` input file. Use synthetic test events or appropriately sanitized logs. Do not upload real sensitive authentication logs.
 
-These are educational thresholds, not definitive indicators of compromise.
+## Learning Objectives
 
-## Disclaimer
+- Understanding Linux authentication logs
+- Identifying repeated failed login attempts
+- Basic security event correlation
+- Understanding IP-based risk classification
+- Building a basic SOC monitoring dashboard
+- Generating security reports
 
-This project is designed for educational purposes using sample authentication logs. It is not a production-grade security monitoring system.
+## Project Status
+
+Completed beginner-level portfolio project. Further improvements and testing are planned.
 
 ## Author
 
-M.Azan  
-Python | Linux | Cybersecurity | SOC Learning
+**M.Azan**
+
+Python | Cybersecurity | Blue Team / SOC
+
+GitHub: [@Azaan012](https://github.com/Azaan012)
