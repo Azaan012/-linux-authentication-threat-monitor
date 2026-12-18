@@ -3,7 +3,9 @@
 A Python-based defensive security project that analyzes Linux authentication logs, identifies suspicious login activity, classifies IP-based risks, and displays security insights through a Streamlit dashboard.
 
 ## Project Overview
+## Dashboard Preview
 
+![M.AZAN SOC Dashboard](dashboard.png)
 The Linux Authentication Threat Monitor is a beginner SOC/Blue Team project designed to demonstrate basic authentication log analysis and security monitoring.
 
 It processes authentication events, detects repeated failed login attempts, and highlights potentially suspicious activity for further investigation.
